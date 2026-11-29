@@ -29,4 +29,15 @@
     <string name="settings_title">Settings</string>
     <string name="settings_explanation">Assistant settings will be added as features become available.\n\nDiagnostics record only event names and permission states in local Android logs. Screen content, consent tokens and personal data are never logged.</string>
     <string name="back_to_controls">Back to controls</string>
+    <string name="bot_practice_open">Open simulator bot practice</string>
+    <string name="bot_practice_label">Simulator bot practice</string>
+    <string name="bot_practice_ready">Preview an aim line or let the bot play the practice board.</string>
+    <string name="bot_practice_preview">Preview aim</string>
+    <string name="bot_practice_play">Run bot</string>
+    <string name="bot_practice_reset">Reset board</string>
+    <string name="bot_practice_board">Practice board showing the striker, targets, and aim line</string>
+    <string name="bot_practice_aim_ready">Aim line and contact point shown.</string>
+    <string name="bot_practice_no_shot">No feasible direct or cut shot on this board.</string>
+    <string name="bot_practice_error">The simulator could not finish this shot.</string>
+    <string name="bot_practice_complete">The bot cleared the practice board.</string>
 </resources>

@@ -11,6 +11,15 @@ start/stop controls, settings navigation and privacy-safe local diagnostics. [CB
 adds consent-based screen capture in a foreground service. [CB-32](https://ansamcd.atlassian.net/browse/CB-32)
 adds a permission-checked floating Hide control owned by that service.
 
+## Simulator bot practice
+
+Open **Simulator bot practice** from the launcher. **Preview aim** shows the
+striker path, contact point and target pocket for a simulator-verified shot.
+**Run bot** plays the chosen shot and chooses again from the resulting board
+until the practice targets are cleared or no feasible shot remains. **Reset
+board** restores the two-target fixture. The standalone board uses synthetic
+settings and requires no capture or overlay permission.
+
 ## Modules
 
 | Module | Platform | Direct project dependencies | Responsibility |
