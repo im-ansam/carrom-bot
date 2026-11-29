@@ -40,4 +40,9 @@
     <string name="bot_practice_no_shot">No feasible direct or cut shot on this board.</string>
     <string name="bot_practice_error">The simulator could not finish this shot.</string>
     <string name="bot_practice_complete">The bot cleared the practice board.</string>
+    <string name="pull_ruler_toggle">Toggle calibration pull ruler</string>
+    <string name="pull_ruler_ready">Ruler on for five minutes. Use the recorded right lane and align the arrow base with the white line.</string>
+    <string name="pull_ruler_hidden">Pull ruler hidden.</string>
+    <string name="pull_ruler_needs_overlay">Allow Carrom Bot to display over other apps in Android settings first.</string>
+    <string name="pull_ruler_unavailable">The ruler needs the recorded 1084 × 2412 portrait display.</string>
 </resources>
