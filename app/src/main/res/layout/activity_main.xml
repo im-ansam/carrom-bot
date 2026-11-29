@@ -70,5 +70,12 @@
             android:minHeight="48dp"
             android:text="@string/bot_practice_open"
             android:textAllCaps="false" />
+        <Button
+            android:id="@+id/pull_ruler_button"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:minHeight="48dp"
+            android:text="@string/pull_ruler_toggle"
+            android:textAllCaps="false" />
     </LinearLayout>
 </ScrollView>

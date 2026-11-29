@@ -37,6 +37,7 @@ public class MainActivity : Activity() {
         binding.startButton.setOnClickListener { startSetup() }
         binding.stopButton.setOnClickListener {
             pendingCaptureRequest = null
+            PullRulerWindow.hide()
             stopCapture()
             update(DiagnosticEvent.STOP_PRESSED, state.stop())
         }
@@ -44,6 +45,7 @@ public class MainActivity : Activity() {
             logDiagnostic(DiagnosticEvent.SETTINGS_OPENED, state)
             startActivity(Intent(this, SettingsActivity::class.java))
         }
+        binding.pullRulerButton.setOnClickListener { PullRulerWindow.toggle(this, ::stopCapture) }
         binding.botPracticeButton.setOnClickListener {
             startActivity(Intent(this, BotPracticeActivity::class.java))
         }
@@ -108,6 +110,7 @@ public class MainActivity : Activity() {
     }
 
     private fun startSetup() {
+        PullRulerWindow.hide()
         if (captureState?.phase == CapturePhase.CAPTURING || captureState?.phase == CapturePhase.STARTING) return
         captureState = null
         val observed = state.observeOverlay(Settings.canDrawOverlays(this))

@@ -75,3 +75,14 @@ holdout. Further matrix collection awaits resolution of that observation limit.
 The [terminal observation contract](../terminal-observation-v1.md) now defines
 conservative offline prefix censoring and explicit unobserved stopping state.
 It does not waive this matrix's rest requirement or authorize formal collection.
+
+## Stage A pull ruler
+
+**Toggle calibration pull ruler** shows four labelled arrow-tip bands beside
+the right lane on the recorded 1084 × 2412 portrait layout. On the scoped
+board, line up the arrow base with the white reference and the coloured tip
+with the chosen cyan band. A different board layout or base row requires
+rechecking alignment. This window stays outside the arrow measurement crop
+and receives no touches. It disappears after five minutes or when toggled
+off. Overlay access is required. Verify the recorded fill and one-second
+hold against the original attempt rules.
